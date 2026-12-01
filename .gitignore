@@ -1,0 +1,10 @@
+### 2. `.gitignore`
+
+```gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.env
+.vscode/
+.idea/
